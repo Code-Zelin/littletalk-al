@@ -1,0 +1,23 @@
+{
+  "id": "lesson-001",
+  "theme": "My Favorite Animals",
+  "durationMinutes": 30,
+  "targetWords": [
+    { "text": "cat", "emoji": "🐱" },
+    { "text": "dog", "emoji": "🐶" },
+    { "text": "bird", "emoji": "🐦" },
+    { "text": "fish", "emoji": "🐠" },
+    { "text": "rabbit", "emoji": "🐰" },
+    { "text": "big", "emoji": "🐘" },
+    { "text": "small", "emoji": "🐭" }
+  ],
+  "targetPatterns": ["I like ___.", "It is ___.", "Can it ___?"],
+  "stages": [
+    { "name": "Warm-up", "minutes": 3 },
+    { "name": "New Words", "minutes": 5 },
+    { "name": "Speaking Practice", "minutes": 7 },
+    { "name": "Role-play", "minutes": 8 },
+    { "name": "Free Talk", "minutes": 5 },
+    { "name": "Review", "minutes": 2 }
+  ]
+}

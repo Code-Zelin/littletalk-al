@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local runtime data and logs
+logs/
+server/data/*
+!server/data/.gitignore
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+*.log

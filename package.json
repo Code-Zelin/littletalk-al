@@ -1,0 +1,12 @@
+{
+  "name": "littletalk-ai-v1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm --prefix server test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

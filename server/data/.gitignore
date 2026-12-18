@@ -1,0 +1,3 @@
+# Local child learning memory. Do not commit session transcripts or reports.
+*
+!.gitignore
